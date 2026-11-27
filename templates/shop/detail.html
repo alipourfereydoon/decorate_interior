@@ -1,0 +1,11 @@
+{% extends "base.html" %}
+{% block title %}{{ product.name }} | دکوراسیون داخلی{% endblock %}
+{% block content %}
+<article>
+  <h1>{{ product.name }}</h1>
+  {% if product.image_url %}<img src="{{ product.image_url }}" alt="{{ product.name }}">{% endif %}
+  <p>دسته‌بندی: {{ product.category.name }}</p>
+  <p>{{ product.description|linebreaks }}</p>
+  <strong>{{ product.price }} تومان</strong>
+</article>
+{% endblock %}

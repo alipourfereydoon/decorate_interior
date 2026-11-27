@@ -1,0 +1,15 @@
+{% load static %}
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{% block title %}دکوراسیون داخلی{% endblock %}</title>
+  <link rel="stylesheet" href="{% static 'css/site.css' %}">
+</head>
+<body>
+  <header><a href="{% url 'shop:list' %}">دکوراسیون داخلی</a></header>
+  <main>{% block content %}{% endblock %}</main>
+  <footer>فروشگاه دکوراسیون داخلی</footer>
+</body>
+</html>
